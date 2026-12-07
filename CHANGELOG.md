@@ -1,3 +1,14 @@
+## 0.35.2 (2026-12-07)
+
+### Fix
+
+- **types**: in memory client and tests
+- **backends**: adjust types for kafka
+
+### Refactor
+
+- use builtin list and dict instead of typing
+
 ## 0.35.1 (2026-12-07)
 
 ### Fix
