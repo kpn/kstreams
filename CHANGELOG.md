@@ -1,3 +1,9 @@
+## 0.35.3 (2026-12-21)
+
+### Fix
+
+- **deps**: bump the dev-dependencies group with 5 updates
+
 ## 0.35.2 (2026-12-07)
 
 ### Fix
